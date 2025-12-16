@@ -15,12 +15,12 @@ I am a **Systems Management Engineering** student at Sungkyunkwan University. I 
     * **Control:** Implemented State-based control for missions including **traffic lights, stop lines, and parking**.
     * **Technical Environment:** ROS (bridge/launch), Linux (Ubuntu), Python.
 
-#### 🧠 Dementia Diagnosis Automation & Optimization (2025.03 - 2025.09)
+#### Dementia Diagnosis Automation & Optimization (2025.03 - 2025.09)
 * **Focus:** Automation of cognitive screening using biomarkers.
 * **Quality Control:** Focused on **Data Integrity** through noise removal and original preservation in image preprocessing.
 * **Optimization:** Systematically tuned model performance using **Grid Search**.
 
-#### 🤖 Practical AI Service Development (2025.08)
+#### Practical AI Service Development (2025.08)
 * Leveraged OpenAI API to build AI services and mastered **Prompt Engineering** to ensure output consistency and accuracy.
 
 ---
@@ -40,6 +40,6 @@ I am a **Systems Management Engineering** student at Sungkyunkwan University. I 
 
 ---
 
-### 📫 Contact Me
+### Contact Me
 * **Email:** [serahlim@g.skku.edu](mailto:serahlim@g.skku.edu)
 * **Phone:** +82-10-2612-6446
