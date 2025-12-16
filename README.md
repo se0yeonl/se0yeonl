@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Seoyeon Lim (@seoyeonl)
+# 👋 Hi, I'm Seoyeon Lim
 
 ### Quality Control Engineering Student
 I am a **Systems Management Engineering** student at Sungkyunkwan University. I am passionate about ensuring the highest standards in the automotive industry by integrating **Data Analysis, AI, and Autonomous Systems**. 
