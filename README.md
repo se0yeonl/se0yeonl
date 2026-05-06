@@ -26,17 +26,16 @@ I am a **Systems Management Engineering** student at Sungkyunkwan University. I 
 ---
 
 ### Certifications
-* **품질경영기사** (Quality Management Engineer) 
+* Quality Management Engineer
 * **ADsP** (Advanced Data Science Practitioner)
 * **SMAT** (Service Management Ability Test)
-* **컴퓨터활용능력 2급** (Computer Specialist L2)
+* Computer Specialist L2
 
 ---
 
 ### Education
-* **Sungkyunkwan University** (2023 - Present)
-    * B.S. in Systems Management Engineering (GPA: 3.9 / 4.5)
-* **Daehwa High School** (Graduated 2021)
+* **Sungkyunkwan University** (2025 - Present)
+    * B.S. in Systems Management Engineering
 
 ---
 
